@@ -31,7 +31,7 @@ Click the _New Project_ button to initialise project creation. Project creation 
     ![Project creation window 3/3.](https://github.com/JosephTheMoUSE/MoUSE-docs/blob/main/images/p_manager__screen_2_filled.PNG)
 
 ## Changing the active project
-Outside of special situations (e.g., first start of the application, corrupted project data) when the application starts it opens the last active project. To create a new project or load an already existing project follow instructions from the Initialising new project and Loading existing project sections.
+Outside of special situations (e.g., first start of the application, corrupted project data) when the application starts it opens the last active project. To create a new project or load an already existing project follow instructions from the [Initialising new project](#initialising-new-project) and [Loading existing project](#loading-existing-project) sections.
 ### Initialising new project
 Option to create a new project can be found under _File -> New project_ as presented below. Details about the project creation can be found in the Project initialisation section.
 
