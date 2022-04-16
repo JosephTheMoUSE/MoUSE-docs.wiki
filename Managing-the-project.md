@@ -15,4 +15,15 @@ Important notes:
 audio files can be added to the project only at this step!
 take caution when loading many files. Assuming that 8GB of RAM are available, it is recommended to load recordings of total length not exceeding 300s.
 Finish project creation. Make sure that the number of loaded audio files is correct (after the files are loaded the text “Loaded - audio files” should be displayed) and click the “Finish” button.
+## Changing the active project
+Outside of special situations (e.g., first start of the application, corrupted project data) when the application starts it opens the last active project. To create a new project or load an already existing project follow instructions from the Initialising new project and Loading existing project sections.
+### Initialising new project
+Option to create a new project can be found under “File” -> “New project” as presented in Figure 2. Details about the project creation can be found in the Project initialisation section.
+
+### Loading existing project
+Option to load an existing project can be found under “File” -> “Load project” as presented in Figure 3. This action opens a new window with a list of existing projects (if the list is empty it means that only the currently active project was created).
+
+To load the project first click the project that should be loaded (“Project 1” in the Figure 4). After the project is active, the “load Project” button should be enabled. Click the “load Project” button to load the project.
+
+
 
