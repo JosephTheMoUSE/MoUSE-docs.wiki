@@ -1,6 +1,6 @@
-1. [Project initialization](#project-initialisation)
+1. [Project initialisation](#project-initialisation)
 2. [Changing the active project](#changing-the-active-project)
-    1. [Initialising the project](#initialising-new-project)
+    1. [Initialising new project](#initialising-new-project)
     2. [Loading existing project](#loading-existing-project)
 ## Project initialisation
 When the application is started for the first time an “App initialisation window” window (presented in Figure 1) is opened. Click the “New Project” button to initialise project creation. Project creation consists of 3 steps (also presented in Figure 1):
