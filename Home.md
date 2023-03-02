@@ -1,7 +1,7 @@
 # MoUSE Platform - User Documentation
 <img src="https://avatars.githubusercontent.com/u/80991201?s=400&u=cd01b76957d0ec10525b21f6237184a30e335f20&v=4" width="300"/>
 
-_This documentation is based on the Appendinx B of the engineering thesis "Software platform classifying rodent ultrasonic vocalizations" by Adam Kania, Weronika Ormaniec and Dmytro Zhylko. The thesis was defended on 26th January 2022 at AGH University of Science and Technology in Kraków._
+_The documentation is based on the Appendinx B of the engineering thesis "Software platform classifying rodent ultrasonic vocalizations" by Adam Kania, Weronika Ormaniec and Dmytro Zhylko. The thesis was defended on 26th January 2022 at AGH University of Science and Technology in Kraków._
 
 Pages:  
 ![1. Managing the project](https://github.com/JosephTheMoUSE/MoUSE-docs/wiki/1.-Managing-the-project)  
